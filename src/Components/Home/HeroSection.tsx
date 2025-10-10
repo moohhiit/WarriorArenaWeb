@@ -262,9 +262,7 @@ function AnimatedButton({
       whileHover={{
         scale: 1.05,
         y: -10,
-        boxShadow: outline
-          ? "0 25px 50px rgba(255, 215, 0, 0.2)"
-          : "0 25px 50px rgba(255, 215, 0, 0.4)",
+        // 
         filter: !outline ? "brightness(1.1)" : undefined,
       }}
       whileTap={{ scale: 0.95 }}

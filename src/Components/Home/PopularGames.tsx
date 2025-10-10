@@ -10,11 +10,11 @@ const fadeScale = (delay = 0) => ({
 
 const PopularGames = () => {
   const games = [
-    { name: "Battle Legends", players: "2.5M", tournaments: "450", image: "game controller console" },
-    { name: "Cyber Strike", players: "1.8M", tournaments: "320", image: "gaming setup streaming" },
-    { name: "Realm Wars", players: "1.2M", tournaments: "280", image: "gaming news technology" },
-    { name: "Shadow Ops", players: "950K", tournaments: "180", image: "esports player champion" },
-    { name: "Quantum Arena", players: "750K", tournaments: "120", image: "gaming community friends" },
+    { name: "BGMI", players: "2.5M", tournaments: "450", image: "https://sm.ign.com/t/ign_in/game/b/battlegrou/battlegrounds-mobile-india_ze4x.512.jpg" },
+    { name: "Free Fire", players: "1.8M", tournaments: "320", image: "https://tse1.mm.bing.net/th/id/OIP.XLopS_KCguAmdSn3x3N3VAAAAA?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" },
+    { name: "Valorent", players: "1.2M", tournaments: "280", image: "https://tse1.mm.bing.net/th/id/OIP.exgRnmvBHUhjXdkZMlZf3AHaHa?cb=12&w=1000&h=1000&rs=1&pid=ImgDetMain&o=7&rm=3" },
+    { name: "Call of Duty", players: "950K", tournaments: "180", image: "https://tse4.mm.bing.net/th/id/OIP.KPJXu3r7oo0NH2XLKV4xuQHaHK?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" },
+    { name: "Clash Royale", players: "750K", tournaments: "120", image: "https://tse4.mm.bing.net/th/id/OIP.X5IncMEdLuNNvS9A-bbRZQHaI2?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" },
   ];
 
   return (
@@ -49,13 +49,19 @@ const PopularGames = () => {
             >
               <Card className="bg-gradient-to-br from-card to-gray-900 border-primary/20 hover:border-primary/40 transition-all duration-300 text-center">
                 <CardContent className="p-4">
-                  
+
                   {/* Game Icon */}
                   <div className="w-16 h-16 mx-auto mb-4 rounded-xl overflow-hidden border border-primary/20">
+                    <img
+                      src={game.image}
+                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                    >
+
+                    </img>
+
                     {/* <ImageWithFallback
                       src={`https://images.unsplash.com/200x200/?${game.image}`}
                       alt={game.name}
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                     /> */}
                   </div>
 

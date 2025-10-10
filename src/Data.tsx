@@ -1,3 +1,5 @@
+ import { Trophy, Users, Target, Crown, } from 'lucide-react';
+ 
  export const featuredTournaments = [
     {
       id: 1,
@@ -29,4 +31,11 @@
       status: 'Coming Soon',
       image: 'gaming championship stage'
     },
+  ];
+
+export  const stats = [
+    { label: 'Active Players', value: '50K+', icon: Users },
+    { label: 'Tournaments', value: '1.2K', icon: Trophy },
+    { label: 'Prize Pool', value: '$2M+', icon: Crown },
+    { label: 'Games', value: '15+', icon: Target },
   ];
